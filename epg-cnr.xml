@@ -8,60 +8,6 @@
     <display-name>经济之声</display-name>
     <display-name>CNR-2 经济之声</display-name>
   </channel>
-  <programme start="20261223000000 +0800" stop="20261223020000 +0800" channel="cnr-1">
-    <title lang="zh">千里共良宵</title>
-  </programme>
-  <programme start="20261223020000 +0800" stop="20261223023000 +0800" channel="cnr-1">
-    <title lang="zh">记录中国</title>
-  </programme>
-  <programme start="20261223023000 +0800" stop="20261223040000 +0800" channel="cnr-1">
-    <title lang="zh">昨日新闻重现</title>
-  </programme>
-  <programme start="20261223040000 +0800" stop="20261223043000 +0800" channel="cnr-1">
-    <title lang="zh">养生大讲堂</title>
-  </programme>
-  <programme start="20261223043000 +0800" stop="20261223050000 +0800" channel="cnr-1">
-    <title lang="zh">中央农业广播学校</title>
-  </programme>
-  <programme start="20261223050000 +0800" stop="20261223060000 +0800" channel="cnr-1">
-    <title lang="zh">阳光购物街</title>
-  </programme>
-  <programme start="20261223060000 +0800" stop="20261223063000 +0800" channel="cnr-1">
-    <title lang="zh">国防时空</title>
-  </programme>
-  <programme start="20261223063000 +0800" stop="20261223070000 +0800" channel="cnr-1">
-    <title lang="zh">新闻和报纸摘要</title>
-  </programme>
-  <programme start="20261223070000 +0800" stop="20261223090000 +0800" channel="cnr-1">
-    <title lang="zh">新闻纵横</title>
-  </programme>
-  <programme start="20261223090000 +0800" stop="20261223120000 +0800" channel="cnr-1">
-    <title lang="zh">央广新闻</title>
-  </programme>
-  <programme start="20261223120000 +0800" stop="20261223130000 +0800" channel="cnr-1">
-    <title lang="zh">全球华语广播网</title>
-  </programme>
-  <programme start="20261223130000 +0800" stop="20261223163000 +0800" channel="cnr-1">
-    <title lang="zh">央广新闻</title>
-  </programme>
-  <programme start="20261223163000 +0800" stop="20261223183000 +0800" channel="cnr-1">
-    <title lang="zh">央广新闻晚高峰</title>
-  </programme>
-  <programme start="20261223183000 +0800" stop="20261223190000 +0800" channel="cnr-1">
-    <title lang="zh">全国新闻联播</title>
-  </programme>
-  <programme start="20261223190000 +0800" stop="20261223200000 +0800" channel="cnr-1">
-    <title lang="zh">央广新闻晚高峰</title>
-  </programme>
-  <programme start="20261223200000 +0800" stop="20261223203000 +0800" channel="cnr-1">
-    <title lang="zh">小喇叭</title>
-  </programme>
-  <programme start="20261223203000 +0800" stop="20261223210000 +0800" channel="cnr-1">
-    <title lang="zh">直播中国</title>
-  </programme>
-  <programme start="20261223210000 +0800" stop="20261224000000 +0800" channel="cnr-1">
-    <title lang="zh">央广夜新闻/政务直通</title>
-  </programme>
   <programme start="20261224000000 +0800" stop="20261224020000 +0800" channel="cnr-1">
     <title lang="zh">千里共良宵</title>
   </programme>
@@ -392,71 +338,59 @@
   <programme start="20261229210000 +0800" stop="20261230000000 +0800" channel="cnr-1">
     <title lang="zh">央广夜新闻/政务直通</title>
   </programme>
-  <programme start="20261223000000 +0800" stop="20261223010000 +0800" channel="cnr-2">
-    <title lang="zh">刷新博客</title>
+  <programme start="20261230000000 +0800" stop="20261230020000 +0800" channel="cnr-1">
+    <title lang="zh">千里共良宵</title>
   </programme>
-  <programme start="20261223010000 +0800" stop="20261223020000 +0800" channel="cnr-2">
-    <title lang="zh">观点辩论</title>
+  <programme start="20261230020000 +0800" stop="20261230023000 +0800" channel="cnr-1">
+    <title lang="zh">记录中国</title>
   </programme>
-  <programme start="20261223020000 +0800" stop="20261223030000 +0800" channel="cnr-2">
-    <title lang="zh">民生热点热议</title>
+  <programme start="20261230023000 +0800" stop="20261230040000 +0800" channel="cnr-1">
+    <title lang="zh">昨日新闻重现</title>
   </programme>
-  <programme start="20261223030000 +0800" stop="20261223040000 +0800" channel="cnr-2">
-    <title lang="zh">财经夜读</title>
+  <programme start="20261230040000 +0800" stop="20261230043000 +0800" channel="cnr-1">
+    <title lang="zh">养生大讲堂</title>
   </programme>
-  <programme start="20261223040000 +0800" stop="20261223050000 +0800" channel="cnr-2">
-    <title lang="zh">刷新博客</title>
+  <programme start="20261230043000 +0800" stop="20261230050000 +0800" channel="cnr-1">
+    <title lang="zh">中央农业广播学校</title>
   </programme>
-  <programme start="20261223050000 +0800" stop="20261223060000 +0800" channel="cnr-2">
-    <title lang="zh">新鲜早世界</title>
+  <programme start="20261230050000 +0800" stop="20261230060000 +0800" channel="cnr-1">
+    <title lang="zh">阳光购物街</title>
   </programme>
-  <programme start="20261223060000 +0800" stop="20261223070000 +0800" channel="cnr-2">
-    <title lang="zh">财经早报</title>
+  <programme start="20261230060000 +0800" stop="20261230063000 +0800" channel="cnr-1">
+    <title lang="zh">国防时空</title>
   </programme>
-  <programme start="20261223070000 +0800" stop="20261223073000 +0800" channel="cnr-2">
-    <title lang="zh">新闻和报纸摘要（转中一）</title>
+  <programme start="20261230063000 +0800" stop="20261230070000 +0800" channel="cnr-1">
+    <title lang="zh">新闻和报纸摘要</title>
   </programme>
-  <programme start="20261223073000 +0800" stop="20261223090000 +0800" channel="cnr-2">
-    <title lang="zh">天下财经</title>
+  <programme start="20261230070000 +0800" stop="20261230090000 +0800" channel="cnr-1">
+    <title lang="zh">新闻纵横</title>
   </programme>
-  <programme start="20261223090000 +0800" stop="20261223113000 +0800" channel="cnr-2">
-    <title lang="zh">交易实况</title>
+  <programme start="20261230090000 +0800" stop="20261230120000 +0800" channel="cnr-1">
+    <title lang="zh">央广新闻</title>
   </programme>
-  <programme start="20261223113000 +0800" stop="20261223120000 +0800" channel="cnr-2">
-    <title lang="zh">收盘快评</title>
+  <programme start="20261230120000 +0800" stop="20261230130000 +0800" channel="cnr-1">
+    <title lang="zh">全球华语广播网</title>
   </programme>
-  <programme start="20261223120000 +0800" stop="20261223130000 +0800" channel="cnr-2">
-    <title lang="zh">天天315</title>
+  <programme start="20261230130000 +0800" stop="20261230163000 +0800" channel="cnr-1">
+    <title lang="zh">央广新闻</title>
   </programme>
-  <programme start="20261223130000 +0800" stop="20261223150000 +0800" channel="cnr-2">
-    <title lang="zh">交易实况</title>
+  <programme start="20261230163000 +0800" stop="20261230183000 +0800" channel="cnr-1">
+    <title lang="zh">央广新闻晚高峰</title>
   </programme>
-  <programme start="20261223150000 +0800" stop="20261223160000 +0800" channel="cnr-2">
-    <title lang="zh">收盘快评</title>
+  <programme start="20261230183000 +0800" stop="20261230190000 +0800" channel="cnr-1">
+    <title lang="zh">全国新闻联播</title>
   </programme>
-  <programme start="20261223160000 +0800" stop="20261223170000 +0800" channel="cnr-2">
-    <title lang="zh">经济地理</title>
+  <programme start="20261230190000 +0800" stop="20261230200000 +0800" channel="cnr-1">
+    <title lang="zh">央广新闻晚高峰</title>
   </programme>
-  <programme start="20261223170000 +0800" stop="20261223180000 +0800" channel="cnr-2">
-    <title lang="zh">民生热点热议</title>
+  <programme start="20261230200000 +0800" stop="20261230203000 +0800" channel="cnr-1">
+    <title lang="zh">小喇叭</title>
   </programme>
-  <programme start="20261223180000 +0800" stop="20261223190000 +0800" channel="cnr-2">
-    <title lang="zh">观点辩论</title>
+  <programme start="20261230203000 +0800" stop="20261230210000 +0800" channel="cnr-1">
+    <title lang="zh">直播中国</title>
   </programme>
-  <programme start="20261223190000 +0800" stop="20261223200000 +0800" channel="cnr-2">
-    <title lang="zh">理财柜台</title>
-  </programme>
-  <programme start="20261223200000 +0800" stop="20261223220000 +0800" channel="cnr-2">
-    <title lang="zh">全球资本市场</title>
-  </programme>
-  <programme start="20261223220000 +0800" stop="20261223223000 +0800" channel="cnr-2">
-    <title lang="zh">全国新闻联播（转中一）</title>
-  </programme>
-  <programme start="20261223223000 +0800" stop="20261223230000 +0800" channel="cnr-2">
-    <title lang="zh">天天315</title>
-  </programme>
-  <programme start="20261223230000 +0800" stop="20261224000000 +0800" channel="cnr-2">
-    <title lang="zh">财经夜读</title>
+  <programme start="20261230210000 +0800" stop="20261231000000 +0800" channel="cnr-1">
+    <title lang="zh">央广夜新闻/政务直通</title>
   </programme>
   <programme start="20261224000000 +0800" stop="20261224010000 +0800" channel="cnr-2">
     <title lang="zh">刷新博客</title>
@@ -846,6 +780,72 @@
     <title lang="zh">天天315</title>
   </programme>
   <programme start="20261229230000 +0800" stop="20261230000000 +0800" channel="cnr-2">
+    <title lang="zh">财经夜读</title>
+  </programme>
+  <programme start="20261230000000 +0800" stop="20261230010000 +0800" channel="cnr-2">
+    <title lang="zh">刷新博客</title>
+  </programme>
+  <programme start="20261230010000 +0800" stop="20261230020000 +0800" channel="cnr-2">
+    <title lang="zh">观点辩论</title>
+  </programme>
+  <programme start="20261230020000 +0800" stop="20261230030000 +0800" channel="cnr-2">
+    <title lang="zh">民生热点热议</title>
+  </programme>
+  <programme start="20261230030000 +0800" stop="20261230040000 +0800" channel="cnr-2">
+    <title lang="zh">财经夜读</title>
+  </programme>
+  <programme start="20261230040000 +0800" stop="20261230050000 +0800" channel="cnr-2">
+    <title lang="zh">刷新博客</title>
+  </programme>
+  <programme start="20261230050000 +0800" stop="20261230060000 +0800" channel="cnr-2">
+    <title lang="zh">新鲜早世界</title>
+  </programme>
+  <programme start="20261230060000 +0800" stop="20261230070000 +0800" channel="cnr-2">
+    <title lang="zh">财经早报</title>
+  </programme>
+  <programme start="20261230070000 +0800" stop="20261230073000 +0800" channel="cnr-2">
+    <title lang="zh">新闻和报纸摘要（转中一）</title>
+  </programme>
+  <programme start="20261230073000 +0800" stop="20261230090000 +0800" channel="cnr-2">
+    <title lang="zh">天下财经</title>
+  </programme>
+  <programme start="20261230090000 +0800" stop="20261230113000 +0800" channel="cnr-2">
+    <title lang="zh">交易实况</title>
+  </programme>
+  <programme start="20261230113000 +0800" stop="20261230120000 +0800" channel="cnr-2">
+    <title lang="zh">收盘快评</title>
+  </programme>
+  <programme start="20261230120000 +0800" stop="20261230130000 +0800" channel="cnr-2">
+    <title lang="zh">天天315</title>
+  </programme>
+  <programme start="20261230130000 +0800" stop="20261230150000 +0800" channel="cnr-2">
+    <title lang="zh">交易实况</title>
+  </programme>
+  <programme start="20261230150000 +0800" stop="20261230160000 +0800" channel="cnr-2">
+    <title lang="zh">收盘快评</title>
+  </programme>
+  <programme start="20261230160000 +0800" stop="20261230170000 +0800" channel="cnr-2">
+    <title lang="zh">经济地理</title>
+  </programme>
+  <programme start="20261230170000 +0800" stop="20261230180000 +0800" channel="cnr-2">
+    <title lang="zh">民生热点热议</title>
+  </programme>
+  <programme start="20261230180000 +0800" stop="20261230190000 +0800" channel="cnr-2">
+    <title lang="zh">观点辩论</title>
+  </programme>
+  <programme start="20261230190000 +0800" stop="20261230200000 +0800" channel="cnr-2">
+    <title lang="zh">理财柜台</title>
+  </programme>
+  <programme start="20261230200000 +0800" stop="20261230220000 +0800" channel="cnr-2">
+    <title lang="zh">全球资本市场</title>
+  </programme>
+  <programme start="20261230220000 +0800" stop="20261230223000 +0800" channel="cnr-2">
+    <title lang="zh">全国新闻联播（转中一）</title>
+  </programme>
+  <programme start="20261230223000 +0800" stop="20261230230000 +0800" channel="cnr-2">
+    <title lang="zh">天天315</title>
+  </programme>
+  <programme start="20261230230000 +0800" stop="20261231000000 +0800" channel="cnr-2">
     <title lang="zh">财经夜读</title>
   </programme>
 </tv>
