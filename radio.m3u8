@@ -45,6 +45,8 @@ https://lhttp.qingting.fm/live/15318146/64k.mp3
 https://rscdn.ajmide.com/r_3829/nglive_3829.m3u8
 #EXTINF:-1,947爱乐厅·欧洲现场
 https://rscdn.ajmide.com/r_3830/nglive_3830.m3u8
+#EXTINF:-1,A Radio for OST
+https://hkradio.myaddr.io/listen/a_radio_for_ost/radio.aac
 #EXTINF:-1,A-Line Radio
 http://202.39.43.67:1935/live/RA000001/chunklist.m3u8
 #EXTINF:-1,A1中文电台
@@ -61,8 +63,6 @@ https://n10.rcs.revma.com/h4ta80hbqwuvv
 https://stream.zeno.fm/7tlyb215x5xtv
 #EXTINF:-1,Alxa Chinese Radio
 http://lhttp.qingting.fm/live/5022521/64k.mp3
-#EXTINF:-1,Alxa Mongolian Radio
-http://lhttp.qingting.fm/live/5022555/64k.mp3
 #EXTINF:-1,Anison动漫音乐台
 http://pool.anison.fm:9000/AniSonFM(320)?
 #EXTINF:-1,ARA FM
@@ -95,22 +95,24 @@ https://lhttp.qingting.fm/live/5021912/64k.mp3
 https://live.xmcdn.com/live/764/64.m3u8
 #EXTINF:-1,AsiaFM亚洲音乐台（HLS）
 https://ls-hw.qtfm.cn/live/4581.m3u8
-#EXTINF:-1,AsiaFM郫都区综合广播
-https://lhttp.qingting.fm/live/4581/64k.mp3?
-#EXTINF:-1,Auto FM汽车联播网
-https://lhttp.qtfm.cn/live/15318569/64k.mp3
 #EXTINF:-1,B&B RADIO 幫幫廣播網
 https://cdn280.ccdntech.com/live-http/_definst_/vod280_Live/bb/playlist.m3u8
 #EXTINF:-1,BCC Country Network
 https://stream.rcs.revma.com/k6q5h6yy2tzuv
+#EXTINF:-1,Beijing Art
+https://lhttp.qingting.fm/live/333/64k.mp3
 #EXTINF:-1,Beijing Art（HLS）
 https://ls-hw.qtfm.cn/live/333.m3u8
 #EXTINF:-1,Beijing Metro
 https://lhttp.qingting.fm/live/5022463/64k.mp3
+#EXTINF:-1,Beijing Traffic
+http://lhttp.qingting.fm/live/336/64k.mp3
 #EXTINF:-1,Big B Radio - Cpop
 https://antares.dribbcast.com/proxy/cpop?mp=/s
 #EXTINF:-1,Big B Radio亚洲音乐台
 https://antares.dribbcast.com/proxy/apop?mp=/s
+#EXTINF:-1,BIG BIG MIX – 乐享音乐 标清
+https://lhttp-hw.qtfm.cn/live/4913/64k.mp3
 #EXTINF:-1,BIG BIG MIX – 乐享音乐 标清（HLS）
 https://ls-hw.qtfm.cn/live/4913.m3u8
 #EXTINF:-1,BIGCOWFM大牛网络电台 | 马来西亚中文网络电台
@@ -139,8 +141,8 @@ https://wstvcpudali.v.myalicdn.com/wstvcpud/udrmbtv2_1/index.m3u8?adapt=0&BR=aud
 https://wstvcpudali.v.myalicdn.com/wstvcpud/udrmbtv7_1/index.m3u8?adapt=0&BR=audio
 #EXTINF:-1,BTV科教伴音
 https://wstvcpudali.v.myalicdn.com/wstvcpud/udrmbtv3_1/index.m3u8?adapt=0&BR=audio
-#EXTINF:-1,Canton News Radio China
-http://ls.qingting.fm/live/4848.m3u8
+#EXTINF:-1,Bunibear 一
+https://www.dropbox.com/scl/fi/ahal4h56yg96o9xj2vs60/Bunibear-11songs.mp3?rlkey=7iic8giau54krzcn3qh02vafs&st=r1oij2k1&raw=1
 #EXTINF:-1,CAPITAL 958
 https://playerservices.streamtheworld.com/api/livestream-redirect/CAPITAL958FM_PREM.aac
 #EXTINF:-1,Capital 958 Radio
@@ -181,18 +183,18 @@ https://piccpndali.v.myalicdn.com/audio/cctv7_2.m3u8
 https://piccpndali.v.myalicdn.com/audio/cctv8_2.m3u8
 #EXTINF:-1,CCTV-9纪录伴音
 https://piccpndali.v.myalicdn.com/audio/cctv9_2.m3u8
-#EXTINF:-1,CCTV-少儿伴音
-https://piccpndali.v.myalicdn.com/audio/cctv14_2.m3u8
 #EXTINF:-1,CCTV1
 http://8.138.7.223/%E3%80%90%E5%85%AC%E4%BC%97%E5%8F%B7%EF%BC%9A%E6%A6%B4%E8%8A%92%E7%94%B5%E8%A7%86%E3%80%91/cctv1.m3u8
+#EXTINF:-1,CETV-1伴音
+https://piccpndali.v.myalicdn.com/audio/cetv1_2.m3u8
+#EXTINF:-1,CETV-2伴音
+https://piccpndali.v.myalicdn.com/audio/cetv2_2.m3u8
 #EXTINF:-1,CETV-3伴音
 https://piccpndali.v.myalicdn.com/audio/cetv3_2.m3u8
 #EXTINF:-1,CGTN - English
 https://english-livetx.cgtn.com/hls/yypdyyctzb_sd.m3u8
 #EXTINF:-1,CGTN TV audio 伴音
 https://hlspackager.akamaized.net/live/DB/CGTN_ENGLISH/HLS/CGTN_ENGLISH-mp4a_128000_eng=20000.m3u8
-#EXTINF:-1,Chengtu Economics Radio
-http://ls.qingting.fm/live/1121.m3u8
 #EXTINF:-1,Chenyifaer Radio
 https://radio.chatcyf.com/chenyifaer.mp3
 #EXTINF:-1,China Plus
@@ -207,10 +209,6 @@ http://radio.chinesemusicworld.com/chinesemusic.ogg
 https://5b2959fe11444.streamlock.net/radio/fm961.stream/playlist.m3u8
 #EXTINF:-1,CHMB AM1320 Mainstream Broadcasting Corporation
 http://n05.radiojar.com/nugqupcv8qzuv?1611015943=&rj-tok=AAABdxgRmqYARTfy-oDrHGtfeA&rj-ttl=5
-#EXTINF:-1,CHTV百姓健康频道
-https://p2hs.vzan.com/1532537644/njyq869272051046520219/live.m3u8
-#EXTINF:-1,CityFM Macau - 90.5 FM
-https://lhttp.qtfm.cn/live/20500153/64k.mp3
 #EXTINF:-1,CityFM Macau - 90.5 FM（HLS）
 https://ls-hw.qtfm.cn/live/20500153/64k.m3u8?format=aac
 #EXTINF:-1,CityFM城市音乐台
@@ -271,12 +269,8 @@ https://lhttp.qtfm.cn/live/20500215/64k.mp3
 https://ls-hw.qtfm.cn/live/20500215/64k.m3u8?format=aac
 #EXTINF:-1,FM97 舟山交通音乐广播（HLS）
 https://ls-hw.qtfm.cn/live/1161.m3u8
-#EXTINF:-1,Footprint Radio Broadcast Ministry 美蹤廣播電台
-https://cast6.my-control-panel.com/proxy/footprint/stream
 #EXTINF:-1,Fred Film Radio(中文)
 https://s10.webradio-hosting.com/proxy/fredradiocn/stream
-#EXTINF:-1,Fujian News（HLS）
-https://ls-hw.qtfm.cn/live/1731.m3u8
 #EXTINF:-1,Gachi Station #1
 https://stream.zeno.fm/y513614qvzzuv
 #EXTINF:-1,Gachi Station #2
@@ -289,8 +283,12 @@ https://fm.hardbest.cn/listen/hardcore/radio.mp3
 https://stream.hrbtv.net/gdpl/playlist.m3u8
 #EXTINF:-1,HIT FM台北之音
 https://breezeradio.com.cn/proxy/audio?url=https%3A%2F%2Fhitoradio-ott2b2.cdn.hinet.net%2Fott2b2-hitoradio%2Fn1077%2Fplaylist.m3u8
+#EXTINF:-1,Hk
+https://rthkradiocnrhk-live.akamaized.net/hls/live/2046111/radiocnrhk/master.m3u8
 #EXTINF:-1,HKI
 http://player4.juyun.tv/camera/158562106.m3u8
+#EXTINF:-1,Hong Kong Radio Community
+https://stream.hkcr.live/audio/stream.m3u8
 #EXTINF:-1,house remix set2023
 https://stream.zeno.fm/seq238fmesytv
 #EXTINF:-1,i like radio
@@ -327,8 +325,6 @@ http://playerservices.streamtheworld.com/api/livestream-redirect/LOVE972FMAAC.aa
 https://stream.ginnet.cloud/live0119lo-p4rb/_definst_/fm903/playlist.m3u8
 #EXTINF:-1,M Radio 全國廣播
 https://n03.rcs.revma.com/044q61ha7a0uv
-#EXTINF:-1,M80 Radio Macau - Rock
-https://stream-icy.bauermedia.pt/m80rock.aac
 #EXTINF:-1,Melody FM
 https://stream.rcs.revma.com/2u1n6dtbv4uvv/hls.m3u8
 #EXTINF:-1,Music of China 中国音乐
@@ -341,8 +337,6 @@ http://lhttp.qingting.fm/live/20194/64k.mp3
 http://lhttp.qingting.fm/live/4984/64k.mp3
 #EXTINF:-1,Needs Radio 全球華語廣播網
 https://cdn280.ccdntech.com/live-http/_definst_/vod280_Live/needs/chunklist.m3u8
-#EXTINF:-1,Ningbo News
-https://lhttp.qingting.fm/live/1138/64k.mp3
 #EXTINF:-1,NUGS-China Radio
 https://stream.zeno.fm/ftap1exq6k8uv
 #EXTINF:-1,OnFM 最舒服歌曲
@@ -357,6 +351,8 @@ https://live.radi.fm/stream/zh.aac
 https://radio.s366.online/api/radio/stream.mp3
 #EXTINF:-1,RADIO CLUB DJ
 http://4stream.pl:18272/stream
+#EXTINF:-1,Radio Collection
+http://www.radioking.com/play/radio-collection/296545
 #EXTINF:-1,Radio Impetus 心动电台
 https://lhttp-hw.qtfm.cn/live/20500161/64k.mp3
 #EXTINF:-1,Radio Liangyou Tongxing Channel
@@ -411,6 +407,8 @@ https://cdnefm.tbs.seoul.kr/tbs/_definst_/tbs_efm_web_360.smil/chunklist.m3u8
 https://radio.themaestroradio.com/listen/maestro_china/radio.mp3
 #EXTINF:-1,Tiktok网络电台-英语频道
 https://stream.zeno.fm/advmk81bu68uv
+#EXTINF:-1,Touhou Radio
+https://touhou.uchuu.top/stream/aac
 #EXTINF:-1,Translation of the Quran in Chinese
 https://serverkw.quran-uni.com:8138/;
 #EXTINF:-1,Tsingtao Music & Sports Radio
@@ -421,6 +419,8 @@ http://playerservices.streamtheworld.com/api/livestream-redirect/UFM_1003AAC.aac
 https://playerservices.streamtheworld.com/api/livestream-redirect/UFM_1003_SC
 #EXTINF:-1,Universal Health Radio (粵語)
 https://radio.universalhealthradio.org/uhr-yue.mp3
+#EXTINF:-1,Urumtsi Uyghur Radio
+http://ls.qingting.fm/live/1923.m3u8
 #EXTINF:-1,WGBB Radio – 95.9FM | 1240AM
 https://cast4.servcast.net/proxy/wgbb/wgbb.mp3
 #EXTINF:-1,WHRW Binghamton 90.5 FM
@@ -433,8 +433,6 @@ https://stream.zeno.fm/mqk26vrxshstv
 https://azura.xradio.zone/listen/xradio/radio.mp3
 #EXTINF:-1,YES 933 Radio
 http://playerservices.streamtheworld.com/api/livestream-redirect/YES933AAC.aac
-#EXTINF:-1,ZENO FM Candid Talk
-https://stream.zeno.fm/7ue0q6p2p48uv
 #EXTINF:-1,ZENO FM 良友同行频道
 https://stream.zeno.fm/2uvcyzjw38ivv
 #EXTINF:-1,아리랑모바일방송
@@ -451,12 +449,14 @@ http://n03.rcs.revma.com/mk0c5vq122hvv
 http://202.39.43.67:1935/live/RA000076/chunklist.m3u8
 #EXTINF:-1,漢聲中波
 http://202.39.43.67:1935/live/RA000074/chunklist.m3u8
-#EXTINF:-1,濁水溪FM90.1
-http://test.taiwan-radio.tw:8000/YL.FM90.1
+#EXTINF:-1,牽手之聲網路台
+http://us3.internet-radio.com:8232/stream
 #EXTINF:-1,環宇廣播電台
 https://n06.rcs.revma.com/srn5f9kmwxhvv
 #EXTINF:-1,阿基米德-健康电台
 https://lhttp-hw.qtfm.cn/live/20500232/64k.mp3
+#EXTINF:-1,爱上海 LIVE 24
+https://bp-resource-dfl.bestv.cn/148/3/video.m3u8
 #EXTINF:-1,安徽交通广播
 https://satellitepull.cnr.cn/live/wxahjtgb/playlist.m3u8
 #EXTINF:-1,安徽交通广播 高清
@@ -497,22 +497,18 @@ https://lhttp-hw.qtfm.cn/live/20211692/64k.mp3
 https://rscdn.ajmide.com/r_3145/nglive_3145.m3u8
 #EXTINF:-1,兵团之声
 https://live.ximalaya.com/radio-first-page-app/live/1838/64.m3u8?transcode=ts
+#EXTINF:-1,沧州长书文艺广播
+https://lhttp.qingting.fm/live/5021902/64k.mp3
 #EXTINF:-1,曹县人民广播电台
 http://lhttp.qingting.fm/live/5022340/64k.mp3
 #EXTINF:-1,测试16
 https://js1.amtb.cn/liveedge/_definst_/smil:livetv.smil/playlist.m3u8
 #EXTINF:-1,测试3
 https://piccpndali.v.myalicdn.com/audio/xianggangweishi_2.m3u8
-#EXTINF:-1,长三角公共卫生网络电台
-https://rscdn.ajmide.com/r_3142/nglive_3142.m3u8
 #EXTINF:-1,长沙音乐广播
 https://lhttp.qtfm.cn/live/20847/64k.mp3
-#EXTINF:-1,潮州戏曲广播
-http://ls.qingting.fm/live/4595.m3u8
 #EXTINF:-1,成都潮台
 https://live.ximalaya.com/radio-first-page-app/live/2781/64.m3u8
-#EXTINF:-1,成都交通文艺广播（HLS）
-https://ls-hw.qtfm.cn/live/4891.m3u8
 #EXTINF:-1,成都文化休闲广播
 https://lhttp-hw.qtfm.cn/live/4892/64k.mp3
 #EXTINF:-1,大愛網路電台
@@ -525,8 +521,6 @@ http://live.ximalaya.com/radio-first-page-app/live/2819/64.m3u8
 https://ls-hw.qtfm.cn/live/20500061/64k.m3u8?format=aac
 #EXTINF:-1,大自然的声音
 https://stream.zeno.fm/5wtp1dkamdluv
-#EXTINF:-1,德惠广播
-http://stream11.jlntv.cn/aac_dehuigb/sd/live.m3u8
 #EXTINF:-1,德兴之声国际广播 DeXing International
 http://player4.juyun.tv/camera/158562106.m3u8?
 #EXTINF:-1,德云社相声合集
@@ -539,16 +533,16 @@ https://a1live.livecdn.yicai.com/live/yicai_radio.m3u8
 http://a1live.livecdn.yicai.com/live/radio_tv.m3u8
 #EXTINF:-1,东方卫视伴音
 https://piccpndali.v.myalicdn.com/audio/dongfang_2.m3u8
-#EXTINF:-1,东丰综合广播
-http://stream3.jlntv.cn/dfgb/playlist.m3u8
+#EXTINF:-1,东方音乐电台 THMR
+https://radio.yunmoan.cn/radio/touhou/320k
 #EXTINF:-1,东莞畅享1075
 https://stream.sun0769.com/dgrtv1/mp4tv11/index.m3u8?channel=1&t=1768649828&ttl=3600&key=6b0bf8d7f487b09d77d33797b44714c0
 #EXTINF:-1,东莞阳光1008
 https://stream.sun0769.com/dgrtv1/mp4tv10/index.m3u8?channel=1&t=1768649559&ttl=3600&key=df76a29809948793e0b4642b3e4cd26d
 #EXTINF:-1,动听音乐台
 https://lhttp-hw.qtfm.cn/live/5022107/64k.mp3
-#EXTINF:-1,风声电台
-https://rscdn.ajmide.com/r_3164/nglive_3164.m3u8
+#EXTINF:-1,都會聲音FM99.7
+http://test.taiwan-radio.tw:8000/TN.FM99.7
 #EXTINF:-1,佛山电台FM94.6真爱946
 https://radiopull.radiofoshan.com.cn/live/1400389414_BSID_42_audio.m3u8
 #EXTINF:-1,佛山电台真爱946
@@ -557,6 +551,8 @@ https://radiopull.radiofoshan.com.cn/live/1400389414_BSID_46_audio.m3u8
 https://radiopull.radiofoshan.com.cn/live/1400820947_BSID_42_audio.m3u8
 #EXTINF:-1,佛山顺德广播
 https://radiopull.radiofoshan.com.cn/live/1400820947_BSID_44_audio.m3u8
+#EXTINF:-1,佛山综合广播
+https://radiopull.radiofoshan.com.cn/live/1400820947_BSID_46_audio.m3u8
 #EXTINF:-1,福建都市生活广播（HLS）
 https://ls-hw.qtfm.cn/live/1736/64k.m3u8
 #EXTINF:-1,福建海峡之声
@@ -565,30 +561,38 @@ https://lhttp-hw.qtfm.cn/live/1744/64k.mp3
 https://lhttp.qtfm.cn/live/1733/64k.mp3
 #EXTINF:-1,福州左海之声
 http://live.zohi.tv/audio/s10001-FM901/index.m3u8
+#EXTINF:-1,抚顺经济交通广播
+https://rscdn.ajmide.com/r_1798/nglive_1798.m3u8
+#EXTINF:-1,抚顺综合广播
+https://rscdn.ajmide.com/r_1800/nglive_1800.m3u8
+#EXTINF:-1,抚松广播
+http://stream7.jlntv.cn/aac_fsgb/sd/live.m3u8
 #EXTINF:-1,复兴电台（测试）
 http://202.39.43.67:1935/live/RA000024/chunklist.m3u8
 #EXTINF:-1,高密广播电视台（HLS）
 https://ls-hw.qtfm.cn/live/20212417/64k.m3u8?format=aac
-#EXTINF:-1,高雄廣播電台
-https://n13.rcs.revma.com/pet2dvug1bkvv
 #EXTINF:-1,高雄港都廣播
 https://n10.rcs.revma.com/q2m07dc59duvv
 #EXTINF:-1,格莱美音乐台
 http://play-radio-stream3.hndt.com/now/yorSd1X2/chunklist.m3u8
 #EXTINF:-1,蛤蜊讲故事
 https://rscdn.ajmide.com/r_2951/nglive_2951.m3u8
-#EXTINF:-1,公安县综合广播（HLS）
-https://ls-hw.qtfm.cn/live/5063/64k.m3u8?format=aac
+#EXTINF:-1,古典音乐厅
+https://rscdn.ajmide.com/r_3831/nglive_3831.m3u8
 #EXTINF:-1,故事广播-阿基米德故事会
 https://lhttp.qtfm.cn/live/20500182/64k.mp3
 #EXTINF:-1,故事广播-阿基米德故事会（HLS）
 https://ls-hw.qtfm.cn/live/20500182/64k.m3u8?format=aac
+#EXTINF:-1,固安县融媒体中心综合广播 FM107.9
+https://lhttp-hw.qtfm.cn/live/20500225/64k.mp3
 #EXTINF:-1,固安综合广播 1079音乐有话说
 https://lhttp-hw.qtfm.cn/live/20211619/64k.mp3
 #EXTINF:-1,广东城市之声
 https://lhttp.qtfm.cn/live/469/64k.mp3
 #EXTINF:-1,广东股市广播
 https://lhttp.qtfm.cn/live/4847/64k.mp3
+#EXTINF:-1,广东股市广播（HLS）
+https://ls-hw.qtfm.cn/live/4847/64k.m3u8?format=aac
 #EXTINF:-1,广东交通之声
 https://lhttp.qtfm.cn/live/1262/64k.mp3
 #EXTINF:-1,广东交通之声（HLS）
@@ -609,22 +613,12 @@ https://lhttp.qtfm.cn/live/1259/64k.mp3
 https://ls-hw.qtfm.cn/live/1259/64k.m3u8?format=aac
 #EXTINF:-1,广东珠江之声
 http://ls.qingting.fm/live/470.m3u8
-#EXTINF:-1,广西教育广播
-https://stream.bbrtv.com:10443/hls/I7LJVL1Gg/I7LJVL1Gg_live.m3u8
-#EXTINF:-1,广西文艺广播 FM950广西音乐台
-https://lhttp-hw.qtfm.cn/live/4875/64k.mp3
-#EXTINF:-1,广西综合广播
-https://stream.bbrtv.com:10443/hls/sIoyCf1Gg/sIoyCf1Gg_live.m3u8
 #EXTINF:-1,广州汽车音乐电台金曲音乐广播
 http://lhttp.qingting.fm/live/20192/64k.mp3
-#EXTINF:-1,广州市番禺区广播电台
-https://lhttp.qtfm.cn/live/20212427/64k.mp3
 #EXTINF:-1,广州新闻资讯广播台
 http://lhttp.qingting.fm/live/4848/64k.mp3
 #EXTINF:-1,贵州故事广播
 http://satellitepull.cnr.cn/live/wx32gzgsgb/playlist.m3u8?wsSession=d8b4488aebb72eb396f72a83-174701428079898&wsIPSercert=5bb043949891952939522be8c9bd5410
-#EXTINF:-1,贵州卫视伴音
-https://piccpndali.v.myalicdn.com/audio/guizhou_2.m3u8
 #EXTINF:-1,贵州音乐广播（HLS）
 https://ls-hw.qtfm.cn/live/20067/64k.m3u8
 #EXTINF:-1,国际新闻
@@ -633,8 +627,12 @@ https://lhttp.qtfm.cn/live/20500172/64k.mp3
 https://ls-hw.qtfm.cn/live/20500172/64k.m3u8?format=aac
 #EXTINF:-1,哈尔滨电视台 新闻综合频道
 http://stream.hrbtv.net/xwzh/playlist.m3u8
+#EXTINF:-1,哈尔滨电视台 影视频道
+http://stream.hrbtv.net/yspd/playlist.m3u8
 #EXTINF:-1,哈尔滨古典音乐广播
 http://lhttp.qingting.fm/live/5022338/64k.mp3
+#EXTINF:-1,哈尔滨经济广播
+https://stream.hrbtv.net/876pl/playlist.m3u8
 #EXTINF:-1,哈尔滨音乐广播
 https://stream.hrbtv.net/yypl/playlist.m3u8
 #EXTINF:-1,哈尔滨综合广播
@@ -651,6 +649,8 @@ https://stream.zeno.fm/r0tbse9jnbptv
 https://lhttp-hw.qtfm.cn/live/15318146/64k.mp3
 #EXTINF:-1,杭州交通经济广播
 http://live.xmcdn.com/live/632/64.m3u8
+#EXTINF:-1,杭州音乐时尚广播
+https://live.xmcdn.com/live/1845/64.m3u8
 #EXTINF:-1,好家庭廣播電台（Classical 台中古典音樂台）
 http://test.taiwan-radio.tw:8000/TC.FM97.7
 #EXTINF:-1,好事聯播網 高雄港都
@@ -713,20 +713,12 @@ http://ls.qingting.fm/live/1286.m3u8
 https://satellitepull.cnr.cn/live/wx32hljcygb/playlist.m3u8?wsSession=a919bd0baf31a1a6f3966f08-174778330216034&wsIPSercert=2683acdad9e689f89519c7ec3f7e218b
 #EXTINF:-1,黑龙江都市·女性广播
 https://lhttp-hw.qtfm.cn/live/4968/64k.mp3
-#EXTINF:-1,黑龙江老年·少儿广播（HLS）
-https://ls-hw.qtfm.cn/live/4972.m3u8
-#EXTINF:-1,黑龙江生活广播
-https://lhttp.qtfm.cn/live/4970/64k.mp3
-#EXTINF:-1,黑龙江生活广播（HLS）
-https://ls-hw.qtfm.cn/live/4970/64k.m3u8
+#EXTINF:-1,黑龙江交通广播
+https://lhttp-hw.qtfm.cn/live/4973/64k.mp3
 #EXTINF:-1,黑龙江卫视伴音
 https://piccpndali.v.myalicdn.com/audio/heilongjiang_2.m3u8
-#EXTINF:-1,黑龙江新闻广播（HLS）
-https://ls-hw.qtfm.cn/live/4974/64k.m3u8
 #EXTINF:-1,衡阳县综合广播 FM105.6汽车音乐电台
 https://live.ximalaya.com/radio-first-page-app/live/1182/64.m3u8?transcode=ts
-#EXTINF:-1,红安县电台（HLS）
-https://ls-hw.qtfm.cn/live/5022646/64k.m3u8
 #EXTINF:-1,湖北之声（调频版）（2）
 https://lhttp.qingting.fm/live/1303/64k.mp3
 #EXTINF:-1,湖北之声（调频版）（2）（HLS）
@@ -735,8 +727,12 @@ https://ls-hw.qtfm.cn/live/1303.m3u8
 http://a.live.hnradio.com/jtpd/radio120k_jtpd.m3u8?auth_key=1588751155-0-0-301d7e28868eff70a72edf5e4569b546
 #EXTINF:-1,湖南音乐之声
 http://a.live.hnradio.com/yypd/radio120k_yypd.m3u8?auth_key=1588751172-0-0-d97b858279c1c86650172b9913ea4af2
+#EXTINF:-1,花都人民广播电台
+https://lhttp.qingting.fm/live/1263/64k.mp3
 #EXTINF:-1,华藏净宗弘化网多元文化台
 https://js1.amtb.cn/liveedge/_definst_/education/playlist.m3u8
+#EXTINF:-1,华藏净宗弘化网净空老法师
+https://vod.amtb.de/liveedge/_definst_/smil:livetv.smil/chunklist_b828000.m3u8
 #EXTINF:-1,华藏净宗弘化网网络念佛堂
 https://vod.amtb.de/liveedge/_definst_/smil:amtb.smil/chunklist_b828000.m3u8
 #EXTINF:-1,华夏之声China FM·西班牙马德里FM92.9
@@ -751,14 +747,16 @@ https://live.ximalaya.com/radio-first-page-app/live/2629/64.m3u8
 https://stream.gensokyoradio.net/2
 #EXTINF:-1,吉林健康娱乐广播 老歌听不够，经典永流传
 https://live-jlr.jlntv.cn/live/fm1019.m3u8
-#EXTINF:-1,吉林旅游广播
-https://live-jlr.jlntv.cn//live/fm1033.m3u8
+#EXTINF:-1,吉林经济广播 老年频率
+https://live-jlr.jlntv.cn/live/fm953.m3u8
 #EXTINF:-1,吉林卫视伴音
 https://piccpndali.v.myalicdn.com/audio/jilin_2.m3u8
-#EXTINF:-1,吉林新闻综合广播
-https://live-jlr.jlntv.cn//live/am738.m3u8
+#EXTINF:-1,吉林乡村广播
+https://live-jlr.jlntv.cn/live/fm976.m3u8
 #EXTINF:-1,吉林音乐广播 东北亚音乐台
 https://live-jlr.jlntv.cn/live/fm927.m3u8
+#EXTINF:-1,吉林资讯广播
+https://live-jlr.jlntv.cn/live/fm1001.m3u8
 #EXTINF:-1,济南故事广播
 https://lhttp.qtfm.cn/live/1672/64k.mp3
 #EXTINF:-1,济南故事广播（HLS）
@@ -767,12 +765,18 @@ https://ls-hw.qtfm.cn/live/1672/64k.m3u8?format=aac
 https://lhttp.qingting.fm/live/1669/64k.mp3
 #EXTINF:-1,济南音乐广播
 https://lhttp.qtfm.cn/live/1671/64k.mp3
-#EXTINF:-1,济宁交通文艺广播
-https://lhttp.qtfm.cn/live/20087/64k.mp3
+#EXTINF:-1,济南音乐广播（HLS）
+https://ls-hw.qtfm.cn/live/1671/64k.m3u8
+#EXTINF:-1,嘉義環球廣播
+http://60.248.53.115:8081/
 #EXTINF:-1,嘉義之音
 http://test.taiwan-radio.tw:8000/CY.FM91.3
+#EXTINF:-1,嘉峪关综合广播
+https://play.kankanlive.com/live/1754366461934397.m3u8
 #EXTINF:-1,佳音經典音樂網
 https://stream.ginnet.cloud/live0119lo-p4rb/_definst_/classic/playlist.m3u8
+#EXTINF:-1,键盘之舞
+https://rscdn.ajmide.com/r_3149/nglive_3149.m3u8
 #EXTINF:-1,江门综合广播（HLS）
 https://ls-hw.qtfm.cn/live/1282.m3u8
 #EXTINF:-1,江苏故事广播
@@ -782,7 +786,7 @@ http://lzlive.vojs.cn/4TaHTeL/92/live.m3u8?
 #EXTINF:-1,江苏金陵之声
 http://lzlive.vojs.cn/Hd2hIgM/92/live.m3u8?
 #EXTINF:-1,江苏经典流行音乐广播
-http://lzlive.vojs.cn/2wtSfrS/92/live.m3u8?
+https://lhttp.qtfm.cn/live/4938/64k.mp3
 #EXTINF:-1,江苏经典流行音乐广播（HLS）
 https://ls-hw.qtfm.cn/live/4938/64k.m3u8?format=aac
 #EXTINF:-1,江苏文艺广播
@@ -795,12 +799,14 @@ http://lzlive.vojs.cn/jAmO6Ng/92/live.m3u8?
 http://live.ximalaya.com/radio-first-page-app/live/613/64.m3u8
 #EXTINF:-1,讲座精选
 https://rscdn.ajmide.com/r_3170/nglive_3170.m3u8
+#EXTINF:-1,界首之声
+https://lhttp.qtfm.cn/live/20207785/64k.mp3
 #EXTINF:-1,界首之声（HLS）
 https://ls-hw.qtfm.cn/live/20207785/64k.m3u8?format=aac
-#EXTINF:-1,津南之声
-http://play.jinnantv.top/live/JNTV2.m3u8
 #EXTINF:-1,晋城交通广播
 https://lhttp.qtfm.cn/live/1189/64k.mp3
+#EXTINF:-1,晋江综合广播
+https://live.ijjnews.com/jjrd/sd/live.m3u8
 #EXTINF:-1,经典105·山东经典音乐广播
 http://audiolive302.iqilu.com/sdradioShenghuo/sdradio04/playlist.m3u8
 #EXTINF:-1 tvg-id="cnr-2",经济之声
@@ -819,30 +825,30 @@ https://stream.pbs.gov.tw/live/TCS/playlist.m3u8
 https://stream.pbs.gov.tw/live/PBS/playlist.m3u8
 #EXTINF:-1,警察廣播電臺 - 宜蘭分臺 FM 101.3
 https://stream.pbs.gov.tw/live/ELS/playlist.m3u8
+#EXTINF:-1,警察廣播電台 - 花蓮台
+http://stream.pbs.gov.tw:1935/live/HLS/playlist.m3u8
 #EXTINF:-1,警察廣播電台 - 全國治安交通網
 http://stream.pbs.gov.tw:1935/live/mp3:PBS/playlist.m3u8
 #EXTINF:-1,警察廣播電台 - 台北台
 http://stream.pbs.gov.tw:1935/live/TPS/playlist.m3u8
-#EXTINF:-1,警察廣播電台 - 台中台
-http://stream.pbs.gov.tw:1935/live/TCS/playlist.m3u8
 #EXTINF:-1,九八新聞台
 https://n17a-eu.rcs.revma.com/pntx1639ntzuv
 #EXTINF:-1,爵士乐
 https://ec3.yesstreaming.net:3455/stream
 #EXTINF:-1,军事新闻
 https://rscdn.ajmide.com/r_3124/nglive_3124.m3u8
-#EXTINF:-1,喀什综合广播
-https://live.ximalaya.com/radio-first-page-app/live/2773/64.m3u8?transcode=ts
 #EXTINF:-1,科技情报站
 https://rscdn.ajmide.com/r_3144/nglive_3144.m3u8
 #EXTINF:-1,恐怖在線（周一至周五23:11）
 https://acast01.kolorboxlab.com/radio/8010/radio.mp3
 #EXTINF:-1,兰州交通音乐广播
 https://liveplus.lzr.com.cn/aac_jtyy/HD/live.m3u8
-#EXTINF:-1,雷声电台
-https://rscdn.ajmide.com/r_3163/nglive_3163.m3u8
+#EXTINF:-1,乐游广播
+https://rscdn.ajmide.com/r_3834/nglive_3834.m3u8
 #EXTINF:-1,李大爷9527
 https://stream.zeno.fm/ijdx5orz8wqvv
+#EXTINF:-1,栗子的輕音樂
+http://lizeradio.com:8080/
 #EXTINF:-1,历史档案
 https://rscdn.ajmide.com/r_3179/nglive_3179.m3u8
 #EXTINF:-1,良友电台同行频道
@@ -851,18 +857,14 @@ https://c23.radioboss.fm/stream/194
 https://c25.radioboss.fm:8334/stream
 #EXTINF:-1,两广之声音乐台
 https://lhttp.qtfm.cn/live/20500149/64k.mp3
+#EXTINF:-1,聊城交通广播（HLS）
+https://ls-hw.qtfm.cn/live/5022263/64k.m3u8?format=aac
 #EXTINF:-1,辽宁交通广播
 https://rscdn.ajmide.com/r_1116/nglive_1116.m3u8
-#EXTINF:-1,辽宁经典音乐广播
-https://rscdn.ajmide.com/r_1115/nglive_1115.m3u8
 #EXTINF:-1,辽宁经济广播
 https://rscdn.ajmide.com/r_1117/nglive_1117.m3u8
-#EXTINF:-1,辽宁生活广播
-https://rscdn.ajmide.com/r_1638/nglive_1638.m3u8
 #EXTINF:-1,辽宁卫视伴音
 https://piccpndali.v.myalicdn.com/audio/liaoning_2.m3u8
-#EXTINF:-1,辽宁乡村广播
-https://rscdn.ajmide.com/r_1122/nglive_1122.m3u8
 #EXTINF:-1,辽宁音乐广播
 https://rscdn.ajmide.com/r_1637/nglive_1637.m3u8
 #EXTINF:-1,辽宁之声
@@ -873,14 +875,16 @@ http://lhttp.qingting.fm/live/20211604/64k.mp3
 https://play.kankanlive.com/live/1719371517772901.m3u8
 #EXTINF:-1,临沂文艺广播
 https://lhttp.qtfm.cn/live/3995/64k.mp3
-#EXTINF:-1,陇南综合广播
-https://play.kankanlive.com/live/1709171646630903.m3u8
 #EXTINF:-1,陇西综合广播
 https://play.kankanlive.com/live/1733905755908367.m3u8
+#EXTINF:-1,鹿泉区FM87.3犀牛电台
+http://live.ximalaya.com/radio-first-page-app/live/2572/64.m3u8
 #EXTINF:-1,轮台之声
 https://lhttp-hw.qtfm.cn/live/20500099/64k.mp3
 #EXTINF:-1,馒头说·历史的温度
 https://rscdn.ajmide.com/r_3172/nglive_3172.m3u8
+#EXTINF:-1,每日廣播公司SAKURA RADIO
+http://test.taiwan-radio.tw:8000/TC.FM98.7
 #EXTINF:-1,每日经济新闻AI电视
 http://swiftplay.hxkjmedia.com/tv/yytestW.m3u8
 #EXTINF:-1,美国之音
@@ -893,6 +897,8 @@ http://kxparadio.serverroom.us:5852/stream.mp3
 https://rscdn.ajmide.com/r_3848/nglive_3848.m3u8
 #EXTINF:-1,蒙古之声
 https://api.xmgspace.me/api/vom-latest/
+#EXTINF:-1,米东广播电台（新疆990音乐广播）
+https://lhttp-hw.qtfm.cn/live/21001/64k.mp3
 #EXTINF:-1,民本廣播 AM 1296
 https://streamak0134.akamaized.net/live0134lh-5gst/_definst_/am1296/playlist.m3u8
 #EXTINF:-1,民本電台-1
@@ -903,22 +909,22 @@ https://streamak0134.akamaized.net/live0134lh-5gst/_definst_/am855/chunklist.m3u
 http://stream3.hndt.com/now/XWfN89gh/playlist.m3u8
 #EXTINF:-1,莫扎特电台
 https://rscdn.ajmide.com/r_3147/nglive_3147.m3u8
+#EXTINF:-1,南方生活广播
+https://lhttp.qtfm.cn/live/468/64k.mp3
 #EXTINF:-1,南方生活广播（HLS）
 https://ls-hw.qtfm.cn/live/468/64k.m3u8?format=aac
 #EXTINF:-1,南方之音
 http://43.254.16.40:8000/KS.FM89.3
 #EXTINF:-1,南京体育广播
 http://live.xmcdn.com/live/88/64.m3u8
+#EXTINF:-1,南京音乐广播
+http://live.xmcdn.com/live/71/64.m3u8
 #EXTINF:-1,南京音乐广播（HLS）
 https://ls-hw.qtfm.cn/live/4963.m3u8
 #EXTINF:-1,南宁故事广播
 https://hls.nntv.cn/nnradio/895_24.m3u8
 #EXTINF:-1,南通交通广播（HLS）
 https://ls-hw.qtfm.cn/live/5021533/64k.m3u8
-#EXTINF:-1,南通经济广播（HLS）
-https://ls-hw.qtfm.cn/live/21327/64k.m3u8
-#EXTINF:-1,内江交通广播
-https://www.scnj.tv/hls_njtv/live/jtgb.m3u8
 #EXTINF:-1,鸟鸣电台
 https://rscdn.ajmide.com/r_3165/nglive_3165.m3u8
 #EXTINF:-1,宁波交通广播（HLS）
@@ -927,12 +933,12 @@ https://ls-hw.qtfm.cn/live/1140.m3u8
 https://lhttp-hw.qtfm.cn/live/1138/64k.mp3
 #EXTINF:-1,臺北電台AM
 https://stream.ginnet.cloud/live0130lo-yfyo/_definst_/am/playlist.m3u8
-#EXTINF:-1,攀枝花交通音乐广播（HLS）
-https://ls-hw.qtfm.cn/live/4905/64k.m3u8?format=aac
 #EXTINF:-1,平湖广播 FM90.6（直播间视频流）
 http://l.cztvcloud.com/channels/lantian/SXpinghu4/720p.m3u8
 #EXTINF:-1,屏東大武山廣播
 http://59.120.255.171:8081/
+#EXTINF:-1,浦口综合广播
+http://live.xmcdn.com/live/2697/64.m3u8
 #EXTINF:-1,千里之外
 https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/playlist.m3u8
 #EXTINF:-1,青岛FM9.26
@@ -941,14 +947,12 @@ https://lhttp.qtfm.cn/live/20176/64k.mp3
 https://ls-hw.qtfm.cn/live/20176/64k.m3u8
 #EXTINF:-1,青岛FM96.4 CGTN Radio
 https://rscdn.ajmide.com/r_49/nglive_49.m3u8
-#EXTINF:-1,青岛音乐·体育广播
-http://video10.qtv.com.cn/zhiboytgb/manifest.m3u8
+#EXTINF:-1,青岛经济广播
+http://lhttp.qingting.fm/live/1674/64k.mp3
 #EXTINF:-1,清晨音乐台(AAC)
 https://ls-hw.qtfm.cn/live/4915/64k.m3u8?format=aac
 #EXTINF:-1,情感电台
 https://rscdn.ajmide.com/r_3131/nglive_3131.m3u8
-#EXTINF:-1,泉州刺桐之声
-https://lhttp.qingting.fm/live/5022360/64k.mp3
 #EXTINF:-1,全澳华语广播华厦之声
 http://46.4.40.246:8059/stream
 #EXTINF:-1,人间卫视
@@ -971,22 +975,12 @@ http://audiolive302.iqilu.com/sdradioJiaotong/sdradio05/playlist.m3u8
 https://piccpndali.v.myalicdn.com/audio/shandong_2.m3u8
 #EXTINF:-1,山东音乐广播
 http://audiolive302.iqilu.com/sdradioYinyue/sdradio07/playlist.m3u8
-#EXTINF:-1,山东综合广播
-https://lhttp.qtfm.cn/live/20234/64k.mp3
-#EXTINF:-1,山海屯青少年之聲
-https://n02.rcs.revma.com/zr7xzec59duvv
 #EXTINF:-1,山西故事广播
 https://lhttp-hw.qtfm.cn/live/5022511/64k.mp3
-#EXTINF:-1,山西农村广播（HLS）
-https://ls-hw.qtfm.cn/live/1186.m3u8
-#EXTINF:-1,山西卫视伴音
-https://piccpndali.v.myalicdn.com/audio/shan1xi_2.m3u8
-#EXTINF:-1,山西综合广播
-https://lhttp.qtfm.cn/live/20491/64k.mp3?app
-#EXTINF:-1,陕西音乐广播
-https://lhttp.qtfm.cn/live/4873/64k.mp3
 #EXTINF:-1,汕头综合广播
 https://stream.zeno.fm/fjsl1teq6vjuv
+#EXTINF:-1,上海长三角之声广播 FM89.9
+https://lhttp-hw.qtfm.cn/live/275/64k.mp3
 #EXTINF:-1,上海长三角之声广播 FM89.9（HLS）
 https://ls-hw.qtfm.cn/live/275.m3u8
 #EXTINF:-1,上海第一财经广播 FM90.9
@@ -1011,8 +1005,6 @@ https://lhttp-hw.qtfm.cn/live/267/64k.mp3
 https://ls-hw.qtfm.cn/live/267.m3u8
 #EXTINF:-1,上海流行音乐广播 动感101 FM101.7(AAC)
 https://ls-hw.qtfm.cn/live/274/64k.m3u8?format=aac
-#EXTINF:-1,上海浦东FM100.1新娱乐广播
-http://lhttp.qingting.fm/live/5022341/64k.mp3
 #EXTINF:-1,上海戏剧曲艺广播 AM1197 FM97.2
 https://lhttp-hw.qtfm.cn/live/269/64k.mp3
 #EXTINF:-1,上海新闻广播
@@ -1039,6 +1031,10 @@ http://ls.qingting.fm/live/1271.m3u8
 https://satellitepull.cnr.cn/live/wxszzs/playlist.m3u8?wsSession=d966c1f28016a758d88ba0c2-174761731342853&wsIPSercert=270c8446fe14303f2433a2f164ccd9e5
 #EXTINF:-1,沈阳新闻综合广播
 https://rscdn.ajmide.com/r_1288/nglive_1288.m3u8
+#EXTINF:-1,生命之光广播电台
+https://stream.radiojar.com/z3ctv2zxm2zuv.m4a
+#EXTINF:-1,石家庄综合广播
+http://lhttp.qingting.fm/live/1652/64k.mp3
 #EXTINF:-1,世新廣播電台-1
 https://stream.ginnet.cloud/live0115lo-89xv/_definst_/fm881/playlist.m3u8
 #EXTINF:-1,世新廣播電台-2
@@ -1057,14 +1053,18 @@ https://ls-hw.qtfm.cn/live/4886/64k.m3u8?format=aac
 https://lhttp.qtfm.cn/live/4906/64k.mp3
 #EXTINF:-1,四川音乐广播
 https://lhttp.qtfm.cn/live/1110/64k.mp3
-#EXTINF:-1,四川音乐广播（HLS）
-https://ls-hw.qtfm.cn/live/1110/64k.m3u8?format=aac
 #EXTINF:-1,苏州都市音乐广播
 http://lhttp.qingting.fm/live/2803/64k.mp3
+#EXTINF:-1,苏州儿童广播
+http://lhttp.qingting.fm/live/2807/64k.mp3
+#EXTINF:-1,苏州交通经济广播
+http://lhttp.qingting.fm/live/2806/64k.mp3
 #EXTINF:-1,苏州新闻广播
 http://lhttp.qingting.fm/live/2808/64k.mp3
 #EXTINF:-1,台灣廣播 松嶺台
 http://test.taiwan-radio.tw:8000/NT.AM630
+#EXTINF:-1,台灣廣播 台北二台
+http://test.taiwan-radio.tw:8000/TP.AM1188
 #EXTINF:-1,台灣廣播 台北一台
 http://test.taiwan-radio.tw:8000/TP.AM1323
 #EXTINF:-1,台灣廣播 台中台
@@ -1107,14 +1107,10 @@ https://rscdn.ajmide.com/r_3106/nglive_3106.m3u8
 https://ls-hw.qtfm.cn/live/20500178/64k.m3u8?format=aac
 #EXTINF:-1,听梦想FM
 https://lhttp-hw.qtfm.cn/live/4917/64k.mp3
-#EXTINF:-1,听梦想FM（HLS）
-https://ls-hw.qtfm.cn/live/4917.m3u8
 #EXTINF:-1,听云评书台
 https://m.tyradio.uk/typs.mp3
 #EXTINF:-1,听云戏曲台
 https://m.tyradio.uk/tyxq.mp3
-#EXTINF:-1,听云相声台
-https://m.tyradio.uk/tyxs.mp3
 #EXTINF:-1,听云音乐台
 https://m.tyradio.uk/radio.mp3
 #EXTINF:-1,湾区音乐台_鹤山音乐广播
@@ -1135,16 +1131,16 @@ http://stream3.hndt.com/now/WBhgSD3A/playlist.m3u8
 https://v.hwadzan.info/liveedge/_definst_/smil:wdmaster.smil/playlist.m3u8
 #EXTINF:-1,西安音乐广播（HLS）
 https://ls-hw.qtfm.cn/live/1612.m3u8
-#EXTINF:-1,西江之声
-https://lhttp-hw.qtfm.cn/live/5022379/64k.mp3?
+#EXTINF:-1,西藏交通文旅广播
+http://satellitepull.cnr.cn/live/wxxzdsshgb/playlist.m3u8?wsSession=51c2a224185caba966715acd-174700953160318&wsIPSercert=5bb043949891952939522be8c9bd5410
 #EXTINF:-1,厦门音乐广播
 https://rscdn.ajmide.com/r_1275/nglive_1275.m3u8
+#EXTINF:-1,厦门音乐广播（HLS）
+https://ls-hw.qtfm.cn/live/1739/64k.m3u8
 #EXTINF:-1,厦门综合广播
 https://rscdn.ajmide.com/r_1274/nglive_1274.m3u8
 #EXTINF:-1,夏河电视台汉藏双语综合频道
 http://play.kankanlive.com/live/1711956137852982.m3u8
-#EXTINF:-1,咸阳音乐广播
-https://hplayer1.juyun.tv/camera/63973146.m3u8
 #EXTINF:-1,香港普通话台
 https://rthkradiopth-live.akamaized.net/hls/live/2040082/radiopth/master.m3u8
 #EXTINF:-1,香港電台第六台
@@ -1155,10 +1151,18 @@ https://rthkradiopth-live.akamaized.net/hls/live/2040082/radiopth/index_64_a.m3u
 https://rthkradio2-live.akamaized.net/hls/live/2040078/radio2/index_64_a.m3u8
 #EXTINF:-1,襄阳交通音乐广播
 http://ls.qingting.fm/live/1308.m3u8
+#EXTINF:-1,新疆汉语新闻广播
+http://satellitepull.cnr.cn/live/wxxjxwgb/playlist.m3u8?wsSession=c650605f64c6488d38b66982-174717961694872&wsIPSercert=29f90b67755e3a4646651f7aa8eb5fd6
 #EXTINF:-1,新疆交通广播
 https://live.ximalaya.com/radio-first-page-app/live/987/64.m3u8?transcode=ts
+#EXTINF:-1,新疆柯语广播
+https://live.ximalaya.com/radio-first-page-app/live/1692/64.m3u8?transcode=ts
+#EXTINF:-1,新疆维语文艺广播
+https://lhttp.qtfm.cn/live/20639/64k.mp3
 #EXTINF:-1,新疆音乐广播
 https://live.ximalaya.com/radio-first-page-app/live/1364/64.m3u8?transcode=ts
+#EXTINF:-1,新聲廣播FM99.3
+http://test.taiwan-radio.tw:8000/HC.FM99.3
 #EXTINF:-1,新闻听天下
 https://rscdn.ajmide.com/r_3067/nglive_3067.m3u8
 #EXTINF:-1,新西兰中文广播电台
@@ -1186,7 +1190,7 @@ https://rscdn.ajmide.com/r_3143/nglive_3143.m3u8
 #EXTINF:-1,雪声电台
 https://rscdn.ajmide.com/r_3162/nglive_3162.m3u8
 #EXTINF:-1,烟台音乐广播
-http://live.xmcdn.com/live/2716/64.m3u8
+https://lhttp.qtfm.cn/live/1683/64k.mp3
 #EXTINF:-1,延边朝鲜语文艺生活广播 문예생활방송
 https://srs.iybtv.cn/audio/FM1023/index.m3u8
 #EXTINF:-1,延边朝鲜语新闻综合广播
@@ -1203,14 +1207,12 @@ https://lhttp.qingting.fm/live/2805/64k.mp3
 https://stream.zeno.fm/98wt67yfky8uv
 #EXTINF:-1,一个个人私用的歌单
 https://stream.zeno.fm/rzsc1h2izunuv
-#EXTINF:-1,义乌新闻（HLS）
-https://ls-hw.qtfm.cn/live/20537/64k.m3u8
 #EXTINF:-1,音乐家推荐
 https://rscdn.ajmide.com/r_3832/nglive_3832.m3u8
-#EXTINF:-1,银川都市经济广播
-https://rscdn.ajmide.com/r_1284/nglive_1284.m3u8
-#EXTINF:-1,银川交通音乐广播
-https://rscdn.ajmide.com/r_1199/nglive_1199.m3u8
+#EXTINF:-1,音乐剧剧场
+https://rscdn.ajmide.com/r_3148/nglive_3148.m3u8
+#EXTINF:-1,有线直播新闻台
+http://cm61-10-2-143.hkcable.com.hk/live_freedirect/hd110_h.live/playlist.m3u8
 #EXTINF:-1,雨声
 https://stream.zeno.fm/ckptaagp6x8uv
 #EXTINF:-1,雨声轻音乐
@@ -1219,16 +1221,20 @@ https://stream.zeno.fm/689zc32y4x8uv
 https://rscdn.ajmide.com/r_3184/nglive_3184.m3u8
 #EXTINF:-1,云梦音乐台（HLS）
 https://ls-hw.qtfm.cn/live/20500187/64k.m3u8?format=aac
-#EXTINF:-1,云梦综合台（HLS）
-https://ls-hw.qtfm.cn/live/20500204/64k.m3u8?format=aac
 #EXTINF:-1,云南国际广播 Yunnan International Radio
 https://gbw.ynradio.cn/radio/gjgb.stream/playlist.m3u8
-#EXTINF:-1,枣庄交通·文艺广播
-https://lhttp.qtfm.cn/live/1688/64k.mp3
+#EXTINF:-1,云南音乐广播
+https://gbw.ynradio.cn/radio/yygb.stream/playlist.m3u8
+#EXTINF:-1,曾文溪廣播電台
+https://n09.rcs.revma.com/9ssfduqkr0hvv
+#EXTINF:-1,彰化關懷電台
+http://test.taiwan-radio.tw:8000/CH.FM91.1
 #EXTINF:-1,浙江城市之声
 http://ali-m-l.cztv.com/channels/lantian/fm107/128k.m3u8
 #EXTINF:-1,浙江交通之声
 http://ali-m-l.cztv.com/channels/lantian/fm93/128k.m3u8
+#EXTINF:-1,浙江经济广播
+http://ali-m-l.cztv.com/channels/lantian/fm95/128k.m3u8
 #EXTINF:-1,浙江音乐调频
 http://ali-m-l.cztv.com/channels/lantian/fm968/128k.m3u8
 #EXTINF:-1,浙江之声
@@ -1259,6 +1265,8 @@ https://breezeradio.com.cn/proxy/audio?url=https%3A%2F%2Fstream.zeno.fm%2Fmqk26v
 https://stream.zeno.fm/rnxvrexlnajvv
 #EXTINF:-1,中央人民廣播電台 經濟之聲
 http://ngcdn002.cnr.cn/live/jjzs/index.m3u8
+#EXTINF:-1,重庆交通广播
+http://ls.qingting.fm/live/1500.m3u8
 #EXTINF:-1,重庆私家车广播
 http://ls.qingting.fm/live/1502.m3u8
 #EXTINF:-1,重庆音乐广播
@@ -1267,6 +1275,8 @@ http://ls.qingting.fm/live/647.m3u8
 http://ls.qingting.fm/live/1498.m3u8
 #EXTINF:-1,周口综合广播（HLS）
 https://ls-hw.qtfm.cn/live/20212215/64k.m3u8?format=aac
+#EXTINF:-1,珠海交通875·环保经济广播
+http://lhttp.qingting.fm/live/1275/64k.mp3
 #EXTINF:-1,主內真生命
 https://stream.tligradio.org/listen/chinese/radio.mp3
 #EXTINF:-1,主播读经典
@@ -1275,6 +1285,8 @@ https://rscdn.ajmide.com/r_3169/nglive_3169.m3u8
 https://zbzy.zyrb.com.cn/sclivedt/zydt.m3u8
 #EXTINF:-1,自由亚洲
 https://stream.zeno.fm/ub3pfplpqbktv
+#EXTINF:-1,輔大之聲 Voice of FJU FM88.5
+http://fjuvoice885.fju.edu.tw:8000/fjuvoice885.mp3
 #EXTINF:-1,連花廣播電台
 https://n05.rcs.revma.com/vh0xgcc59duvv
 #EXTINF:-1,崂山921
